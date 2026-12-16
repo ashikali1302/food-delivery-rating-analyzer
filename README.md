@@ -1,7 +1,6 @@
 # Food Delivery Rating Analyzer
 
-**Live app:** _add your Streamlit link here after deployment_
-
+**Live app:** https://food-delivery-rating-analyzer-dvtjswozpj8aannosoga5f.streamlit.app/
 ## Problem
 Restaurant partners get many ratings and comments and cannot easily tell why orders are rated badly. This app takes a CSV of orders, finds the low-rated ones, classifies the cause of each complaint and suggests fixes.
 
