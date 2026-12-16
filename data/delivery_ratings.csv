@@ -1,0 +1,203 @@
+order_id,restaurant,cuisine,delivery_minutes,food_rating,delivery_rating,comment
+ORD1001,Chennai Biryani House,Biryani,28,1,3,Way too oily
+ORD1002,Chennai Biryani House,Biryani,48,4,5,Good value
+ORD1003,Chennai Biryani House,Biryani,26,1,5,"Far too salty, couldn't eat it"
+ORD1004,Chennai Biryani House,Biryani,42,2,3,Coupon did not apply
+ORD1005,Pizza Junction,Italian,60,3,2,Order came very late
+ORD1006,Punjab Grill Box,North Indian,81,3,1,Delivered to the wrong floor first
+ORD1007,Chennai Biryani House,Biryani,31,2,3,Container was broken
+ORD1008,Pizza Junction,Italian,49,2,3,"Far too salty, couldn't eat it"
+ORD1009,Punjab Grill Box,North Indian,39,5,5,"Great food, on time"
+ORD1010,Chennai Biryani House,Biryani,27,2,3,Way too oily
+ORD1011,Chennai Biryani House,Biryani,34,2,3,Lid was open on arrival
+ORD1012,Punjab Grill Box,North Indian,77,5,1,No update while I kept waiting
+ORD1013,Saravana Tiffins,South Indian,27,1,4,Coupon did not apply
+ORD1014,Punjab Grill Box,North Indian,40,4,5,Will order again
+ORD1015,Chennai Biryani House,Biryani,62,4,2,Order came very late
+ORD1016,Chennai Biryani House,Biryani,80,3,2,Delivered to the wrong floor first
+ORD1017,Wok Express,Chinese,24,1,5,"Far too salty, couldn't eat it"
+ORD1018,Pizza Junction,Italian,87,5,2,Order came very late
+ORD1019,Saravana Tiffins,South Indian,24,5,3,Loved it!
+ORD1020,Chennai Biryani House,Biryani,70,5,2,No update while I kept waiting
+ORD1021,Chennai Biryani House,Biryani,39,2,5,Lid was open on arrival
+ORD1022,Pizza Junction,Italian,20,4,5,Very tasty
+ORD1023,Punjab Grill Box,North Indian,30,4,4,Good value
+ORD1024,Saravana Tiffins,South Indian,50,2,5,Not worth the money
+ORD1025,Pizza Junction,Italian,47,5,5,Very tasty
+ORD1026,Pizza Junction,Italian,83,3,1,No update while I kept waiting
+ORD1027,Punjab Grill Box,North Indian,23,2,4,Not worth the money
+ORD1028,Chennai Biryani House,Biryani,65,3,2,Took forever to arrive
+ORD1029,Pizza Junction,Italian,24,5,5,"Great food, on time"
+ORD1030,Punjab Grill Box,North Indian,39,2,3,Not worth the money
+ORD1031,Punjab Grill Box,North Indian,41,2,4,Drink spilled on the food
+ORD1032,Wok Express,Chinese,27,1,4,Food was cold and tasteless
+ORD1033,Pizza Junction,Italian,38,1,3,Missing spoon and tissues
+ORD1034,Chennai Biryani House,Biryani,62,4,1,No update while I kept waiting
+ORD1035,Saravana Tiffins,South Indian,91,3,1,No update while I kept waiting
+ORD1036,Pizza Junction,Italian,45,2,4,Not worth the money
+ORD1037,Chennai Biryani House,Biryani,33,2,4,Tasted stale
+ORD1038,Wok Express,Chinese,21,4,3,Good value
+ORD1039,Punjab Grill Box,North Indian,23,4,3,"Great food, on time"
+ORD1040,Pizza Junction,Italian,33,1,4,Container was broken
+ORD1041,Saravana Tiffins,South Indian,22,5,5,Loved it!
+ORD1042,Chennai Biryani House,Biryani,37,4,3,"Great food, on time"
+ORD1043,Saravana Tiffins,South Indian,35,1,4,Gravy leaked all over the bag
+ORD1044,Saravana Tiffins,South Indian,32,2,4,Lid was open on arrival
+ORD1045,Wok Express,Chinese,43,5,3,"Great food, on time"
+ORD1046,Punjab Grill Box,North Indian,63,5,1,Order came very late
+ORD1047,Chennai Biryani House,Biryani,35,1,3,"Far too salty, couldn't eat it"
+ORD1048,Chennai Biryani House,Biryani,22,4,5,"Great food, on time"
+ORD1049,Wok Express,Chinese,48,1,5,"Far too salty, couldn't eat it"
+ORD1050,Chennai Biryani House,Biryani,33,5,4,"Great food, on time"
+ORD1051,Punjab Grill Box,North Indian,85,3,2,Delivered to the wrong floor first
+ORD1052,Punjab Grill Box,North Indian,49,4,3,Good value
+ORD1053,Pizza Junction,Italian,23,4,5,"Great food, on time"
+ORD1054,Pizza Junction,Italian,82,3,1,Order came very late
+ORD1055,Punjab Grill Box,North Indian,94,5,2,No update while I kept waiting
+ORD1056,Pizza Junction,Italian,46,2,5,Food was cold and tasteless
+ORD1057,Saravana Tiffins,South Indian,66,5,1,Order came very late
+ORD1058,Punjab Grill Box,North Indian,42,5,3,Will order again
+ORD1059,Pizza Junction,Italian,48,1,3,Overpriced
+ORD1060,Punjab Grill Box,North Indian,30,1,5,Rice was undercooked
+ORD1061,Saravana Tiffins,South Indian,37,5,5,Loved it!
+ORD1062,Chennai Biryani House,Biryani,48,1,5,Food was cold and tasteless
+ORD1063,Punjab Grill Box,North Indian,24,2,3,Missing spoon and tissues
+ORD1064,Punjab Grill Box,North Indian,49,1,4,Box was crushed
+ORD1065,Saravana Tiffins,South Indian,31,5,5,"Great food, on time"
+ORD1066,Saravana Tiffins,South Indian,45,4,4,Loved it!
+ORD1067,Saravana Tiffins,South Indian,30,5,5,"Great food, on time"
+ORD1068,Punjab Grill Box,North Indian,66,4,1,Delivered to the wrong floor first
+ORD1069,Saravana Tiffins,South Indian,89,4,2,Waited more than an hour
+ORD1070,Saravana Tiffins,South Indian,26,2,4,Rice was undercooked
+ORD1071,Chennai Biryani House,Biryani,28,5,5,Very tasty
+ORD1072,Wok Express,Chinese,46,5,3,Loved it!
+ORD1073,Punjab Grill Box,North Indian,76,3,1,No update while I kept waiting
+ORD1074,Wok Express,Chinese,45,2,4,Drink spilled on the food
+ORD1075,Pizza Junction,Italian,48,1,4,Food was cold and tasteless
+ORD1076,Wok Express,Chinese,49,1,4,Tasted stale
+ORD1077,Chennai Biryani House,Biryani,49,5,5,Will order again
+ORD1078,Chennai Biryani House,Biryani,29,5,5,Good value
+ORD1079,Punjab Grill Box,North Indian,29,1,3,Container was broken
+ORD1080,Wok Express,Chinese,48,4,5,Very tasty
+ORD1081,Punjab Grill Box,North Indian,46,1,4,Lid was open on arrival
+ORD1082,Saravana Tiffins,South Indian,38,2,4,Container was broken
+ORD1083,Wok Express,Chinese,36,5,5,"Great food, on time"
+ORD1084,Chennai Biryani House,Biryani,81,3,1,Order came very late
+ORD1085,Saravana Tiffins,South Indian,24,4,3,"Great food, on time"
+ORD1086,Wok Express,Chinese,44,4,4,Good value
+ORD1087,Pizza Junction,Italian,84,4,2,Waited more than an hour
+ORD1088,Saravana Tiffins,South Indian,20,4,4,"Great food, on time"
+ORD1089,Saravana Tiffins,South Indian,42,5,3,Very tasty
+ORD1090,Saravana Tiffins,South Indian,23,5,3,Good value
+ORD1091,Pizza Junction,Italian,39,5,4,Very tasty
+ORD1092,Pizza Junction,Italian,49,2,3,Container was broken
+ORD1093,Wok Express,Chinese,75,5,2,No update while I kept waiting
+ORD1094,Wok Express,Chinese,28,5,3,Will order again
+ORD1095,Saravana Tiffins,South Indian,80,5,1,Waited more than an hour
+ORD1096,Saravana Tiffins,South Indian,69,5,1,Took forever to arrive
+ORD1097,Wok Express,Chinese,37,2,4,Gravy leaked all over the bag
+ORD1098,Saravana Tiffins,South Indian,32,4,5,Good value
+ORD1099,Wok Express,Chinese,31,2,4,Tasted stale
+ORD1100,Pizza Junction,Italian,37,4,4,"Great food, on time"
+ORD1101,Punjab Grill Box,North Indian,20,2,4,Container was broken
+ORD1102,Saravana Tiffins,South Indian,49,4,5,Very tasty
+ORD1103,Chennai Biryani House,Biryani,38,4,3,Good value
+ORD1104,Saravana Tiffins,South Indian,25,4,4,Good value
+ORD1105,Punjab Grill Box,North Indian,80,4,2,Order came very late
+ORD1106,Wok Express,Chinese,65,4,1,No update while I kept waiting
+ORD1107,Chennai Biryani House,Biryani,31,4,5,Loved it!
+ORD1108,Chennai Biryani House,Biryani,50,4,3,Loved it!
+ORD1109,Pizza Junction,Italian,68,4,1,No update while I kept waiting
+ORD1110,Saravana Tiffins,South Indian,28,2,3,Too expensive for this quantity
+ORD1111,Saravana Tiffins,South Indian,23,4,4,Very tasty
+ORD1112,Wok Express,Chinese,42,1,3,Drink spilled on the food
+ORD1113,Saravana Tiffins,South Indian,44,2,5,"Far too salty, couldn't eat it"
+ORD1114,Chennai Biryani House,Biryani,38,4,4,Very tasty
+ORD1115,Wok Express,Chinese,22,5,3,Good value
+ORD1116,Wok Express,Chinese,50,2,5,Tasted stale
+ORD1117,Saravana Tiffins,South Indian,43,2,5,Drink spilled on the food
+ORD1118,Wok Express,Chinese,46,2,4,Not worth the money
+ORD1119,Chennai Biryani House,Biryani,88,3,2,No update while I kept waiting
+ORD1120,Pizza Junction,Italian,30,4,4,Will order again
+ORD1121,Saravana Tiffins,South Indian,31,2,4,Tiny portion for 350 rupees
+ORD1122,Pizza Junction,Italian,28,4,5,"Great food, on time"
+ORD1123,Chennai Biryani House,Biryani,86,4,1,Delivered to the wrong floor first
+ORD1124,Wok Express,Chinese,20,1,4,Box was crushed
+ORD1125,Wok Express,Chinese,29,5,4,Very tasty
+ORD1126,Pizza Junction,Italian,43,2,4,Container was broken
+ORD1127,Punjab Grill Box,North Indian,74,3,1,Order came very late
+ORD1128,Chennai Biryani House,Biryani,50,4,3,"Great food, on time"
+ORD1129,Wok Express,Chinese,93,5,2,Took forever to arrive
+ORD1130,Saravana Tiffins,South Indian,83,3,2,Took forever to arrive
+ORD1131,Pizza Junction,Italian,21,1,5,Rice was undercooked
+ORD1132,Saravana Tiffins,South Indian,44,5,3,Loved it!
+ORD1133,Pizza Junction,Italian,90,4,2,Waited more than an hour
+ORD1134,Chennai Biryani House,Biryani,90,3,1,Delivered to the wrong floor first
+ORD1135,Wok Express,Chinese,40,1,3,Way too oily
+ORD1136,Pizza Junction,Italian,22,4,3,Very tasty
+ORD1137,Wok Express,Chinese,45,4,5,Good value
+ORD1138,Wok Express,Chinese,29,5,4,Very tasty
+ORD1139,Pizza Junction,Italian,50,1,3,Chicken was dry and hard
+ORD1140,Saravana Tiffins,South Indian,65,3,1,Waited more than an hour
+ORD1141,Pizza Junction,Italian,20,2,4,Chicken was dry and hard
+ORD1142,Pizza Junction,Italian,21,1,4,Tiny portion for 350 rupees
+ORD1143,Wok Express,Chinese,27,2,5,"Far too salty, couldn't eat it"
+ORD1144,Saravana Tiffins,South Indian,37,1,5,Box was crushed
+ORD1145,Punjab Grill Box,North Indian,22,4,3,Will order again
+ORD1146,Pizza Junction,Italian,38,5,4,Loved it!
+ORD1147,Wok Express,Chinese,42,5,4,Very tasty
+ORD1148,Pizza Junction,Italian,22,1,4,Tiny portion for 350 rupees
+ORD1149,Pizza Junction,Italian,65,3,1,Order came very late
+ORD1150,Pizza Junction,Italian,44,1,4,"Far too salty, couldn't eat it"
+ORD1151,Wok Express,Chinese,25,5,5,Good value
+ORD1152,Chennai Biryani House,Biryani,33,2,4,Too expensive for this quantity
+ORD1153,Saravana Tiffins,South Indian,91,4,2,No update while I kept waiting
+ORD1154,Chennai Biryani House,Biryani,30,2,4,Too expensive for this quantity
+ORD1155,Wok Express,Chinese,46,4,5,Very tasty
+ORD1156,Wok Express,Chinese,26,2,5,Container was broken
+ORD1157,Wok Express,Chinese,26,5,5,"Great food, on time"
+ORD1158,Punjab Grill Box,North Indian,42,2,3,Gravy leaked all over the bag
+ORD1159,Pizza Junction,Italian,42,4,4,Very tasty
+ORD1160,Chennai Biryani House,Biryani,22,1,3,Coupon did not apply
+ORD1161,Chennai Biryani House,Biryani,24,5,5,Will order again
+ORD1162,Pizza Junction,Italian,33,5,4,"Great food, on time"
+ORD1163,Wok Express,Chinese,32,1,5,Got someone else's order
+ORD1164,Chennai Biryani House,Biryani,86,4,2,Took forever to arrive
+ORD1165,Punjab Grill Box,North Indian,46,5,3,Good value
+ORD1166,Pizza Junction,Italian,30,2,4,Tiny portion for 350 rupees
+ORD1167,Saravana Tiffins,South Indian,27,5,3,Good value
+ORD1168,Chennai Biryani House,Biryani,90,5,2,Delivered to the wrong floor first
+ORD1169,Saravana Tiffins,South Indian,21,1,5,Tiny portion for 350 rupees
+ORD1170,Chennai Biryani House,Biryani,34,4,5,Good value
+ORD1171,Chennai Biryani House,Biryani,33,4,3,Good value
+ORD1172,Punjab Grill Box,North Indian,42,2,5,Gravy leaked all over the bag
+ORD1173,Punjab Grill Box,North Indian,47,5,4,Good value
+ORD1174,Pizza Junction,Italian,22,1,5,Chicken was dry and hard
+ORD1175,Punjab Grill Box,North Indian,43,4,4,Loved it!
+ORD1176,Chennai Biryani House,Biryani,42,2,3,Gravy leaked all over the bag
+ORD1177,Punjab Grill Box,North Indian,29,5,4,Good value
+ORD1178,Saravana Tiffins,South Indian,86,5,1,Waited more than an hour
+ORD1179,Saravana Tiffins,South Indian,47,2,5,Chicken was dry and hard
+ORD1180,Saravana Tiffins,South Indian,38,1,3,Overpriced
+ORD1181,Punjab Grill Box,North Indian,41,1,4,Tiny portion for 350 rupees
+ORD1182,Pizza Junction,Italian,88,4,2,Delivered to the wrong floor first
+ORD1183,Punjab Grill Box,North Indian,29,1,4,Overpriced
+ORD1184,Chennai Biryani House,Biryani,82,5,2,Order came very late
+ORD1185,Chennai Biryani House,Biryani,41,5,4,Loved it!
+ORD1186,Pizza Junction,Italian,44,4,5,Good value
+ORD1187,Punjab Grill Box,North Indian,27,5,3,"Great food, on time"
+ORD1188,Pizza Junction,Italian,68,5,1,Took forever to arrive
+ORD1189,Punjab Grill Box,North Indian,21,5,5,"Great food, on time"
+ORD1190,Chennai Biryani House,Biryani,30,5,3,"Great food, on time"
+ORD1191,Saravana Tiffins,South Indian,48,5,5,Very tasty
+ORD1192,Punjab Grill Box,North Indian,28,5,4,Will order again
+ORD1193,Chennai Biryani House,Biryani,22,1,3,Overpriced
+ORD1194,Pizza Junction,Italian,45,2,3,Lid was open on arrival
+ORD1195,Pizza Junction,Italian,31,2,5,Tasted stale
+ORD1196,Punjab Grill Box,North Indian,27,2,3,"Far too salty, couldn't eat it"
+ORD1197,Pizza Junction,Italian,74,5,1,Delivered to the wrong floor first
+ORD1198,Punjab Grill Box,North Indian,23,4,3,Loved it!
+ORD1199,Punjab Grill Box,North Indian,23,4,3,Very tasty
+ORD1200,Saravana Tiffins,South Indian,31,2,5,Box was crushed
+ORD1201,Chennai Biryani House,Biryani,92,5,1,Biryani was absolutely amazing
+ORD1202,Wok Express,Chinese,40,2,3,
